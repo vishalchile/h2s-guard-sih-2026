@@ -28,20 +28,35 @@ alerts and personal exposure history monitoring.
 
 ## Project Demonstration
 
-[![Watch H₂S Guard Project Demo](https://img.youtube.com/vi/1uKxfoS9exg/0.jpg)](https://www.youtube.com/watch?v=1uKxfoS9exg)
+[![Watch Project Demo](https://img.youtube.com/vi/1uKxfoS9exg/0.jpg)](https://www.youtube.com/watch?v=1uKxfoS9exg)
 
 Click on the above image to watch the project demonstration.
 
-[Watch Full Demonstration on YouTube](https://www.youtube.com/watch?v=1uKxfoS9exg)
+## Hardware Prototype
+
+<p align="center">
+  <img src="./prototype.png" width="350" alt="H2S Guard Hardware Prototype">
+</p>
+
+The initial hardware prototype developed by Team Sixth
+Sense demonstrates compact component arrangement,
+hardware integration and enclosure design for the
+proposed wearable monitoring system.
+
+## Project Presentation
+
+[View SIH 2026 Project Presentation (PDF)](./SIH2026-Presentation.pdf)
+
+[Download Project Presentation](./SIH2026-Presentation.pdf?raw=true)
 
 ## Technologies and Concepts
 
-![ESP32]
-![AI]
-![ML]
-![IoT]
-![Computer Vision]
-![Embedded Systems]
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-blue?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-orange?style=for-the-badge)
+![IoT](https://img.shields.io/badge/Internet_of_Things-green?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-purple?style=for-the-badge)
+![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-grey?style=for-the-badge)
 
 ## Problem Statement
 
@@ -49,9 +64,9 @@ Passive Colorimetric H₂S Exposure-Dosimeter Wristband
 with AI-Based Quantitative Reading.
 
 Conventional visual sensing patches require manual
-interpretation. H₂S Guard proposes a combination of
-passive chemical sensing and digital image analysis
-for personal exposure monitoring.
+interpretation. H₂S Guard proposes combining passive
+chemical sensing and digital image analysis for
+personal exposure monitoring.
 
 ## Proposed Hardware Components
 
@@ -59,7 +74,7 @@ for personal exposure monitoring.
 - Camera Module
 - OLED Display
 - H₂S-Sensitive Colorimetric Patch
-- LED Illumination
+- Controlled LED Illumination
 - Temperature and Humidity Sensors
 - Buzzer
 - Vibration Motor
@@ -73,12 +88,12 @@ for personal exposure monitoring.
 - Camera-based colour analysis
 - AI/ML-based exposure estimation
 - Temperature and humidity compensation
-- OLED display for exposure readings
+- OLED-based exposure indication
 - Buzzer and vibration alerts
 - Digital exposure history
 - Web-based monitoring dashboard
 
-## System Architecture
+## Proposed System Architecture
 
 ```mermaid
 flowchart TD
@@ -102,8 +117,8 @@ flowchart TD
 2. A camera captures the sensing patch under
    controlled LED illumination.
 
-3. Image processing extracts colour features
-   using RGB, HSV, CIELAB and Delta E.
+3. Image processing extracts colour features using
+   RGB, HSV, CIELAB and Delta E.
 
 4. A proposed machine learning regression model
    estimates H₂S exposure using calibrated data.
@@ -111,21 +126,21 @@ flowchart TD
 5. Temperature and humidity compensation is
    considered to improve measurement reliability.
 
-6. The estimated exposure is displayed on the OLED.
+6. The system is designed to display estimated
+   exposure readings and generate warning alerts.
 
-7. The proposed system generates warning alerts
-   and maintains digital exposure records.
+7. Digital exposure records can be maintained
+   for further monitoring and analysis.
 
 ## Innovation and Uniqueness
 
-- Integration of passive chemical sensing with
-  digital optical interpretation.
-- AI-based quantitative exposure estimation.
-- Compact and portable wearable design.
-- Replaceable colorimetric sensing patch.
-- Controlled illumination and reference-based reading.
-- Environmental compensation.
-- Digital exposure history and monitoring.
+- Integration of passive chemical sensing and AI
+- Camera-based quantitative exposure estimation
+- Compact and modular wearable design
+- Replaceable colorimetric sensing patch
+- Controlled optical measurements
+- Environmental compensation
+- Digital exposure history
 
 ## My Individual Contribution
 
@@ -150,10 +165,6 @@ flowchart TD
 
 INR 2,000 - 3,000 (proposed estimate).
 
-## Project Presentation
-
-[View SIH 2026 Project Presentation](./SIH2026-Presentation.pdf)
-
 ## Skills Gained
 
 - Internet of Things (IoT)
@@ -161,7 +172,7 @@ INR 2,000 - 3,000 (proposed estimate).
 - ESP32 Microcontrollers
 - Hardware Prototyping
 - Sensor Interfacing
-- Artificial Intelligence and Machine Learning Fundamentals
+- AI and Machine Learning Fundamentals
 - System Architecture Design
 - Technical Research
 - Teamwork and Problem-Solving
@@ -170,7 +181,7 @@ INR 2,000 - 3,000 (proposed estimate).
 ## Future Enhancements
 
 - Laboratory calibration and validation
-- Improved machine learning model accuracy
+- Machine learning model training and optimization
 - Cloud-based exposure data storage
 - Real-time cloud monitoring dashboard
 - Mobile application integration
@@ -190,9 +201,9 @@ INR 2,000 - 3,000 (proposed estimate).
 
 ## Project Status
 
-Academic concept and hardware prototype developed
-for the Smart India Hackathon 2026 internal college
-round.
+Academic concept and initial hardware prototype
+developed for the Smart India Hackathon 2026
+internal college round.
 
 The proposed AI/ML-based exposure estimation requires
 further training, calibration and validation.
