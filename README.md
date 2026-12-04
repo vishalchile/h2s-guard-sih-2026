@@ -1,40 +1,47 @@
 # H₂S Guard – AI-Based Wearable Exposure Monitoring
 
-## Smart India Hackathon 2026
+![SIH](https://img.shields.io/badge/Smart_India_Hackathon-2026-orange?style=for-the-badge)
+![Team](https://img.shields.io/badge/Team-Sixth_Sense-blue?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Prototype-green?style=for-the-badge)
 
-| Project Details | Information |
+## Project Overview
+
+H₂S Guard is a wearable exposure monitoring prototype
+designed to estimate Hydrogen Sulfide (H₂S) exposure
+using passive colorimetric sensing, image processing
+and AI-based quantitative analysis.
+
+The proposed system aims to improve industrial worker
+safety through digital exposure estimation, warning
+alerts and personal exposure history monitoring.
+
+## Hackathon Details
+
+| Particular | Details |
 |---|---|
+| Event | Smart India Hackathon 2026 |
 | Team Name | Sixth Sense |
 | Problem Statement ID | SIH26118 |
 | Theme | Smart Automation |
 | Category | Hardware |
 | Stage | Internal College Hackathon |
 
-## Project Overview
-
-H₂S Guard is a wearable exposure monitoring prototype
-designed to estimate Hydrogen Sulfide (H₂S) exposure
-using a passive colorimetric sensing patch, controlled
-optical imaging and AI-based quantitative analysis.
-
-The proposed system aims to improve industrial worker
-safety through digital exposure estimation, local
-warning alerts and exposure history monitoring.
-
 ## Project Demonstration
 
-[![Watch Project Demo](https://img.youtube.com/vi/1uKxfoS9exg/0.jpg)](https://youtu.be/1uKxfoS9exg)
+[![Watch H₂S Guard Project Demo](https://img.youtube.com/vi/1uKxfoS9exg/0.jpg)](https://www.youtube.com/watch?v=1uKxfoS9exg)
 
-Click on the above image to watch the demonstration.
+Click on the above image to watch the project demonstration.
+
+[Watch Full Demonstration on YouTube](https://www.youtube.com/watch?v=1uKxfoS9exg)
 
 ## Technologies and Concepts
 
-[ESP32]
-[AI]
-[ML]
-[IoT]
-[Computer Vision]
-[Embedded Systems]
+![ESP32]
+![AI]
+![ML]
+![IoT]
+![Computer Vision]
+![Embedded Systems]
 
 ## Problem Statement
 
@@ -42,9 +49,9 @@ Passive Colorimetric H₂S Exposure-Dosimeter Wristband
 with AI-Based Quantitative Reading.
 
 Conventional visual sensing patches require manual
-interpretation. Our proposed solution combines passive
-chemical sensing with digital image analysis to improve
-personal exposure awareness and monitoring.
+interpretation. H₂S Guard proposes a combination of
+passive chemical sensing and digital image analysis
+for personal exposure monitoring.
 
 ## Proposed Hardware Components
 
@@ -52,7 +59,7 @@ personal exposure awareness and monitoring.
 - Camera Module
 - OLED Display
 - H₂S-Sensitive Colorimetric Patch
-- Controlled LED Illumination
+- LED Illumination
 - Temperature and Humidity Sensors
 - Buzzer
 - Vibration Motor
@@ -66,73 +73,69 @@ personal exposure awareness and monitoring.
 - Camera-based colour analysis
 - AI/ML-based exposure estimation
 - Temperature and humidity compensation
-- OLED-based exposure indication
+- OLED display for exposure readings
 - Buzzer and vibration alerts
 - Digital exposure history
 - Web-based monitoring dashboard
 
 ## System Architecture
 
-    H₂S Exposure
-         |
-         v
-    Colorimetric Sensing Patch
-         |
-         v
-    Camera and Controlled Illumination
-         |
-         v
-    Image Processing
-         |
-         v
-    Colour Feature Extraction
-         |
-         v
-    ML-Based Exposure Estimation
-         |
-         v
-    Display + Alerts + Exposure Logging
+```mermaid
+flowchart TD
+    A[H2S Exposure] --> B[Colorimetric Sensing Patch]
+    B --> C[Camera and LED Illumination]
+    C --> D[ESP32 and Image Processing]
+    D --> E[Colour Feature Extraction]
+    E --> F[ML-Based Exposure Estimation]
+    G[Temperature and Humidity Data] --> F
+    F --> H[OLED Display]
+    F --> I[Buzzer and Vibration Alerts]
+    F --> J[Digital Exposure History]
+    J --> K[Monitoring Dashboard]
+```
 
 ## Working Principle
 
 1. The passive sensing patch changes colour when
    exposed to hydrogen sulfide.
 
-2. A camera captures the patch under controlled
-   LED illumination.
+2. A camera captures the sensing patch under
+   controlled LED illumination.
 
-3. Image processing extracts colour features using
-   RGB, HSV, CIELAB and Delta E.
+3. Image processing extracts colour features
+   using RGB, HSV, CIELAB and Delta E.
 
 4. A proposed machine learning regression model
-   estimates H₂S exposure from calibrated features.
+   estimates H₂S exposure using calibrated data.
 
 5. Temperature and humidity compensation is
    considered to improve measurement reliability.
 
 6. The estimated exposure is displayed on the OLED.
 
-7. The system is designed to generate alerts and
-   maintain digital exposure records.
+7. The proposed system generates warning alerts
+   and maintains digital exposure records.
 
 ## Innovation and Uniqueness
 
-- Combination of passive chemical sensing and
+- Integration of passive chemical sensing with
   digital optical interpretation.
 - AI-based quantitative exposure estimation.
-- Compact and modular wearable architecture.
-- Replaceable sensing patch.
-- Reference-based optical measurements.
-- Personal exposure history and monitoring.
+- Compact and portable wearable design.
+- Replaceable colorimetric sensing patch.
+- Controlled illumination and reference-based reading.
+- Environmental compensation.
+- Digital exposure history and monitoring.
 
 ## My Individual Contribution
 
-- Idea development and brainstorming.
-- Selection of suitable electronic components.
-- Hardware design and planning.
-- Prototype development.
-- Presentation design and preparation.
-- Team collaboration and project presentation.
+- Idea development and brainstorming
+- Electronic component selection
+- Hardware design and planning
+- Prototype development
+- PPT designing and preparation
+- Technical presentation
+- Team collaboration and problem-solving
 
 ## Potential Applications
 
@@ -147,30 +150,32 @@ personal exposure awareness and monitoring.
 
 INR 2,000 - 3,000 (proposed estimate).
 
-## Future Enhancements
+## Project Presentation
 
-- Laboratory calibration and validation.
-- Improved machine learning model accuracy.
-- Cloud-based exposure data storage.
-- Real-time remote monitoring dashboard.
-- Mobile application integration.
-- Automated safety notifications.
-- Industrial testing and safety certification.
+[View SIH 2026 Project Presentation](./SIH2026-Presentation.pdf)
 
 ## Skills Gained
 
-- Embedded Systems
 - Internet of Things (IoT)
+- Embedded Systems
+- ESP32 Microcontrollers
 - Hardware Prototyping
 - Sensor Interfacing
-- AI and ML Fundamentals
+- Artificial Intelligence and Machine Learning Fundamentals
 - System Architecture Design
-- Research and Problem Solving
-- Teamwork and Technical Presentation
+- Technical Research
+- Teamwork and Problem-Solving
+- Technical Presentation
 
-## Project Presentation
+## Future Enhancements
 
-[View SIH 2026 Presentation](./SIH2026-Presentation.pdf)
+- Laboratory calibration and validation
+- Improved machine learning model accuracy
+- Cloud-based exposure data storage
+- Real-time cloud monitoring dashboard
+- Mobile application integration
+- Automated SMS and email notifications
+- Industrial testing and safety certification
 
 ## Research References
 
@@ -189,8 +194,8 @@ Academic concept and hardware prototype developed
 for the Smart India Hackathon 2026 internal college
 round.
 
-The proposed AI-based exposure estimation requires
-further calibration, training and validation.
+The proposed AI/ML-based exposure estimation requires
+further training, calibration and validation.
 
 ## Team
 
@@ -206,7 +211,7 @@ Electronics and Telecommunication Engineering
 
 ## Disclaimer
 
-This project is an academic research prototype.
-It is not a certified industrial gas detector or
-a replacement for approved occupational safety
-monitoring equipment.
+This project is intended for academic and research
+purposes. It is not a certified industrial gas
+detector or a replacement for approved occupational
+safety monitoring equipment.
