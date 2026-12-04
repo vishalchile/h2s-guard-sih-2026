@@ -45,9 +45,9 @@ proposed wearable monitoring system.
 
 ## Project Presentation
 
-[View SIH 2026 Project Presentation (PDF)](./SIH2026-Presentation.pdf)
+[View SIH 2026 Project Presentation (PDF)](./SIH2026-IDEA-Presentation-Format.pptx_20260930_105832_0000.pdf)
 
-[Download Project Presentation](./SIH2026-Presentation.pdf?raw=true)
+[Download Project Presentation](./SIH2026-IDEA-Presentation-Format.pptx_20260930_105832_0000.pdf?raw=true)
 
 ## Technologies and Concepts
 
